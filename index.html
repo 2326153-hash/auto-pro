@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de Producto Interactiva</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+    <div class="car-image-container">
+        <img id="car-image" src="Sin título.png" alt="Mercedez Benz C300 2023">
+    </div>
+    
+    <div class="car-details">
+        <span class="product-tag">Car</span>
+        <h2>Mercedez Benz C300 2023</h2>
+        <p class="kilometraje">Kilometraje: 25mpg</p>
+        <div class="seguridad-rating">
+            <span>Seguridad:</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+        </div>
+        
+        <p class="color-prompt">Escoge un color:</p>
+        
+        <div class="color-swatches">
+            <div class="swatch red" data-color="red" title="Rojo (Muestra coche Rojo y Negro)"></div>
+            <div class="swatch gray active" data-color="gray" title="Gris (Muestra coche Gris)"></div>
+            <div class="swatch black" data-color="black" title="Negro (Muestra coche Amarillo)"></div>
+        </div>
+        
+        <div class="price-container">
+            <span class="price">$134,450</span>
+        </div>
+        
+        <button id="add-to-cart">Add to Cart</button>
+        
+        </div>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>

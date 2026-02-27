@@ -1,0 +1,147 @@
+body {
+    background-color: #f7e9d7; /* Fondo crema pálido */
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    width: 350px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    overflow: hidden;
+    position: relative;
+}
+
+.car-image-container {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.car-image-container img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.car-details {
+    background-color: #69C662; /* Verde brillante */
+    padding: 20px;
+    color: white;
+}
+
+.product-tag {
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+h2 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 1.4rem;
+}
+
+.kilometraje {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.seguridad-rating {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.star {
+    color: #FFD700; /* Estrellas amarillas */
+    margin-left: 2px;
+}
+
+.color-prompt {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.color-swatches {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.swatch {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.5); /* Borde claro para contraste */
+    cursor: pointer;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.swatch:hover {
+    transform: scale(1.1);
+}
+
+.swatch.active {
+    border-color: white;
+    box-shadow: 0 0 5px rgba(255,255,255,0.8);
+}
+
+.swatch.red { background-color: #E74C3C; }
+.swatch.gray { background-color: #95A5A6; }
+.swatch.black { background-color: #2C3E50; }
+
+.price-container {
+    margin-top: -15px; /* Para alinear el precio como en la imagen */
+    margin-bottom: 15px;
+    text-align: right; /* Alinear precio a la derecha */
+}
+
+.price {
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+#add-to-cart {
+    background-color: #A9A9A9; /* Botón gris */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+#add-to-cart:hover {
+    background-color: #999;
+}
+
+/* Estilo para el botón "¡Excelente elección!", si se habilita */
+/*
+.choice-tag {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.party-popper, .heart-eyes { font-size: 1.2rem; }
+*/
